@@ -16,5 +16,14 @@
     "createdAt": "2026-11-30T17:56:23.814Z",
     "updatedAt": "2026-11-30T17:56:23.814Z",
     "category": "Return Taken Money"
+  },
+  {
+    "id": "exp_20261217960614565204261",
+    "date": "2026-12-01",
+    "description": "Paid to rd and  latur urban account",
+    "amount": 2000,
+    "createdAt": "2026-11-30T17:57:36.520Z",
+    "updatedAt": "2026-11-30T17:57:36.520Z",
+    "category": "Investment"
   }
 ]
