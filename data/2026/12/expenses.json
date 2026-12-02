@@ -1,5 +1,14 @@
 [
   {
+    "id": "exp_20261217962260345424162",
+    "date": "2026-12-02",
+    "description": "Pmt , metro",
+    "amount": 57,
+    "createdAt": "2026-12-02T15:40:34.542Z",
+    "updatedAt": "2026-12-02T15:40:34.543Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217960613035563264",
     "date": "2026-12-01",
     "description": "Auto",
