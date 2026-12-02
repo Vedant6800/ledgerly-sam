@@ -18,6 +18,15 @@
     "category": "Food"
   },
   {
+    "id": "exp_20261217962261606998815",
+    "date": "2026-12-02",
+    "description": "Zepto sabji",
+    "amount": 145,
+    "createdAt": "2026-12-02T15:42:40.700Z",
+    "updatedAt": "2026-12-02T15:42:40.702Z",
+    "category": "Miscellaneous"
+  },
+  {
     "id": "exp_20261217960613035563264",
     "date": "2026-12-01",
     "description": "Auto",
