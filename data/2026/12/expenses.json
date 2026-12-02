@@ -25,5 +25,14 @@
     "createdAt": "2026-11-30T17:57:36.520Z",
     "updatedAt": "2026-11-30T17:57:36.520Z",
     "category": "Investment"
+  },
+  {
+    "id": "exp_2026121796176952191772",
+    "date": "2026-12-01",
+    "description": "Pmt , metro",
+    "amount": 57,
+    "createdAt": "2026-12-02T02:02:32.195Z",
+    "updatedAt": "2026-12-02T02:02:32.196Z",
+    "category": "Transportation"
   }
 ]
