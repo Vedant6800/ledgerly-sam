@@ -1,5 +1,14 @@
 [
   {
+    "id": "exp_20261217962804236557784",
+    "date": "2026-12-03",
+    "description": "Tea for me and kamakshi",
+    "amount": 40,
+    "createdAt": "2026-12-03T06:47:03.655Z",
+    "updatedAt": "2026-12-03T06:47:03.658Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217962260345424162",
     "date": "2026-12-02",
     "description": "Pmt , metro",
