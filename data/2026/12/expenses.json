@@ -9,6 +9,15 @@
     "category": "Food"
   },
   {
+    "id": "exp_20261217963991602798301",
+    "date": "2026-12-03",
+    "description": "Tea",
+    "amount": 30,
+    "createdAt": "2026-12-04T15:46:00.284Z",
+    "updatedAt": "2026-12-04T15:46:00.291Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217962260345424162",
     "date": "2026-12-02",
     "description": "Pmt , metro",
