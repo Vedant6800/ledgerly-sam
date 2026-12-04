@@ -1,5 +1,14 @@
 [
   {
+    "id": "exp_20261217963992009718485",
+    "date": "2026-12-04",
+    "description": "Pmt , metro",
+    "amount": 57,
+    "createdAt": "2026-12-04T15:46:40.971Z",
+    "updatedAt": "2026-12-04T15:46:40.971Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217962804236557784",
     "date": "2026-12-03",
     "description": "Tea for me and kamakshi",
