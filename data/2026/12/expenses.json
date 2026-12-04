@@ -9,6 +9,15 @@
     "category": "Transportation"
   },
   {
+    "id": "exp_20261217963992922327470",
+    "date": "2026-12-04",
+    "description": "Papaya",
+    "amount": 30,
+    "createdAt": "2026-12-04T15:48:12.232Z",
+    "updatedAt": "2026-12-04T15:48:12.232Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217962804236557784",
     "date": "2026-12-03",
     "description": "Tea for me and kamakshi",
