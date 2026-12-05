@@ -9,6 +9,15 @@
     "category": "Rent"
   },
   {
+    "id": "exp_20261217965030880451688",
+    "date": "2026-12-05",
+    "description": "Coffee with smiran",
+    "amount": 120,
+    "createdAt": "2026-12-05T20:38:08.045Z",
+    "updatedAt": "2026-12-05T20:38:08.046Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217963992009718485",
     "date": "2026-12-04",
     "description": "Pmt , metro",
