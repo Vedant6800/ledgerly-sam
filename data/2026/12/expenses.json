@@ -18,6 +18,15 @@
     "category": "Food"
   },
   {
+    "id": "exp_20261217965031564048412",
+    "date": "2026-12-05",
+    "description": "Toothpaste, biscuits for baba , badisowf",
+    "amount": 191,
+    "createdAt": "2026-12-05T20:39:16.404Z",
+    "updatedAt": "2026-12-05T20:39:16.404Z",
+    "category": "Miscellaneous"
+  },
+  {
     "id": "exp_20261217963992009718485",
     "date": "2026-12-04",
     "description": "Pmt , metro",
