@@ -27,6 +27,15 @@
     "category": "Miscellaneous"
   },
   {
+    "id": "exp_20261217965032207308947",
+    "date": "2026-12-05",
+    "description": "Pmt",
+    "amount": 40,
+    "createdAt": "2026-12-05T20:40:20.730Z",
+    "updatedAt": "2026-12-05T20:40:20.731Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217963992009718485",
     "date": "2026-12-04",
     "description": "Pmt , metro",
