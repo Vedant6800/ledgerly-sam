@@ -36,6 +36,15 @@
     "category": "Transportation"
   },
   {
+    "id": "exp_2026121796503308770224",
+    "date": "2026-12-05",
+    "description": "Breakfast",
+    "amount": 55,
+    "createdAt": "2026-12-05T20:41:48.770Z",
+    "updatedAt": "2026-12-05T20:41:48.770Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217963992009718485",
     "date": "2026-12-04",
     "description": "Pmt , metro",
