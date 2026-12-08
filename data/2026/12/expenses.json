@@ -27,6 +27,15 @@
     "category": "Transportation"
   },
   {
+    "id": "exp_20261217967550525069440",
+    "date": "2026-12-06",
+    "description": "Recharge for masi",
+    "amount": 33,
+    "createdAt": "2026-12-08T18:37:32.506Z",
+    "updatedAt": "2026-12-08T18:37:32.506Z",
+    "category": "others"
+  },
+  {
     "id": "exp_20261217965030880451688",
     "date": "2026-12-05",
     "description": "Coffee with smiran",
