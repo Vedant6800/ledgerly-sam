@@ -27,6 +27,15 @@
     "category": "Travel"
   },
   {
+    "id": "exp_2026121796754992200133",
+    "date": "2026-12-06",
+    "description": "Auto",
+    "amount": 60,
+    "createdAt": "2026-12-08T18:36:32.202Z",
+    "updatedAt": "2026-12-08T18:36:32.203Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217965030880451688",
     "date": "2026-12-05",
     "description": "Coffee with smiran",
