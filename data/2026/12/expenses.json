@@ -1,5 +1,14 @@
 [
   {
+    "id": "exp_20261217967548497675676",
+    "date": "2026-12-09",
+    "description": "Metro",
+    "amount": 74,
+    "createdAt": "2026-12-08T18:34:09.767Z",
+    "updatedAt": "2026-12-08T18:34:09.773Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217965029961219331",
     "date": "2026-12-06",
     "description": "Pg rent",
