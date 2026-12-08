@@ -36,6 +36,15 @@
     "category": "others"
   },
   {
+    "id": "exp_20261217967551756327069",
+    "date": "2026-12-06",
+    "description": "Swiggy",
+    "amount": 132,
+    "createdAt": "2026-12-08T18:39:35.635Z",
+    "updatedAt": "2026-12-08T18:39:35.636Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217965030880451688",
     "date": "2026-12-05",
     "description": "Coffee with smiran",
