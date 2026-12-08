@@ -18,6 +18,15 @@
     "category": "Rent"
   },
   {
+    "id": "exp_20261217967549095652033",
+    "date": "2026-12-06",
+    "description": "Auto",
+    "amount": 60,
+    "createdAt": "2026-12-08T18:35:09.565Z",
+    "updatedAt": "2026-12-08T18:35:09.568Z",
+    "category": "Travel"
+  },
+  {
     "id": "exp_20261217965030880451688",
     "date": "2026-12-05",
     "description": "Coffee with smiran",
