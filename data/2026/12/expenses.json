@@ -9,6 +9,15 @@
     "category": "Transportation"
   },
   {
+    "id": "exp_20261217967552517771767",
+    "date": "2026-12-08",
+    "description": "Hungerbox",
+    "amount": 75,
+    "createdAt": "2026-12-08T18:40:51.777Z",
+    "updatedAt": "2026-12-08T18:40:51.777Z",
+    "category": "Food"
+  },
+  {
     "id": "exp_20261217965029961219331",
     "date": "2026-12-06",
     "description": "Pg rent",
