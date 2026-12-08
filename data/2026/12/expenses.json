@@ -18,6 +18,15 @@
     "category": "Food"
   },
   {
+    "id": "exp_20261217967554395795818",
+    "date": "2026-12-07",
+    "description": "Auto",
+    "amount": 88,
+    "createdAt": "2026-12-08T18:43:59.579Z",
+    "updatedAt": "2026-12-08T18:43:59.579Z",
+    "category": "Transportation"
+  },
+  {
     "id": "exp_20261217965029961219331",
     "date": "2026-12-06",
     "description": "Pg rent",
